@@ -22,8 +22,8 @@ dependencies = [
     'evaluate~=0.4.0',
     'openai~=0.27',
     'pandas~=2.0.1',
-    'langchain~=0.0.170',
-    'sentencepiece==0.1.99',
+    'langchain>=0.0.170,<0.4.0',
+    'sentencepiece==0.2.1',
     'bert_score~=0.3',
     'nltk~=3.8',
     'tqdm~=4.65',
@@ -33,7 +33,7 @@ dependencies = [
     'requests_toolbelt~=1.0',
     'textstat~=0.7',
     'tiktoken~=0.4',
-    'transformers==4.29.2',
+    'transformers==5.0.0rc3',
     'wordfreq~=3.0'
 ]
 

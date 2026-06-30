@@ -9,7 +9,7 @@
     "format": "prettier --write \"**/*.{ts,tsx,md}\""
   },
   "devDependencies": {
-    "@babel/core": "^7.18.5",
+    "@babel/core": "^8.0.1",
     "@storybook/addon-actions": "^6.5.9",
     "@storybook/addon-essentials": "^6.5.9",
     "@storybook/addon-info": "^5.3.21",
@@ -45,7 +45,7 @@
     "@mui/icons-material": "^5.8.4",
     "@mui/material": "^5.9.1",
     "date-fns": "^2.29.3",
-    "echarts": "^5.3.3",
+    "echarts": "^6.1.0",
     "echarts-for-react": "^3.0.2",
     "fela": "^12.2.0",
     "lodash.merge": "^4.6.2",
@@ -54,6 +54,6 @@
     "react-dom": "18.2.0",
     "react-fela": "^12.2.0",
     "tinygradient": "^1.1.5",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.1"
   }
 }
